@@ -1,0 +1,34 @@
+C|1|1|Which is the basic accounting equation?|Assets + Liabilities = Equity;Assets = Liabilities + Equity;Revenues - Expenses = Assets;Assets = Revenues - Expenses=b|Assets equal the claims on them: liabilities plus equity.
+S|1|2|Beginning retained earnings 49700, net income 22500, dividends 3200.|Ending retained earnings:69000|49700 + 22500 - 3200 = 69000
+S|1|3|Assets 90000, liabilities 35000, common shares 20000. Find equity and retained earnings.|Total equity:55000;Retained earnings:35000|Equity = 90000 - 35000 = 55000~Retained earnings = 55000 - 20000 = 35000
+J|2|1|A 1500 repair invoice is received but unpaid. Record it.|D:Repairs Expense:1500;C:Accounts Payable:1500|Debit the expense incurred~Credit the amount owed
+J|2|2|Owners invest 100000 cash for common shares. Record it.|D:Cash:100000;C:Common Shares:100000|Cash increases (debit)~Common shares increase (credit)
+C|2|3|What does a balanced trial balance prove?|Total debits equal total credits;No errors exist;Net income is correct;All transactions were recorded=a|It only checks that debits equal credits. Other errors can remain.
+C|3|1|Which needs a period-end adjusting entry?|Owner invests cash;Equipment bought for cash;Utility bill received but unrecorded;Inventory bought for cash=c|The expense belongs to this period, so accrue it.
+J|3|2|Insurance of 2400 for 12 months was prepaid Oct 1. Adjust at Dec 31.|D:Insurance Expense:600;C:Prepaid Insurance:600|2400 / 12 = 200 per month~3 months used = 600
+J|3|3|At year-end, 3 days of wages at 1000 per day are unpaid. Record the accrual.|D:Wages Expense:3000;C:Wages Payable:3000|3 x 1000 = 3000~Debit expense, credit payable
+S|4|1|Cash 45000, receivables 80000, inventory 95000, payables 60000, accrued 15000, short-term loan 20000. Quick ratio as a whole percent?|Quick ratio %:132|(45000 + 80000) / (60000 + 15000 + 20000) = 132%
+C|4|2|The current ratio is:|Current assets / current liabilities;Total assets / total liabilities;Net income / sales;Cash / total assets=a|It compares current assets with current liabilities.
+S|4|3|Sales 276000, cost of goods sold 156000. Find gross profit and margin (whole percent).|Gross profit:120000;Margin %:43|276000 - 156000 = 120000~120000 / 276000 = 43%
+C|5|1|A 152 deposit appears on the bank statement as 512. On the reconciliation:|Add 360 to bank;Add 360 to books;Subtract 360 from bank;Subtract 360 from books=c|The bank overstated its balance by 360.
+J|5|2|FVTOCI shares cost 65000 and are worth 57000 at Dec 31. Record it.|D:Unrealized Loss - FVTOCI:8000;C:FVTOCI Investments:8000|65000 - 57000 = 8000~The loss goes to OCI
+S|5|3|Books 22550, bank 24665. Unrecorded e-transfer in 4200 and interest charge 250. Cheque cleared at 1950 but recorded as 1590. Deposit in transit 3750. Outstanding cheques 1425 and 850.|Adjusted book balance:26140;Adjusted bank balance:26140|22550 + 4200 - 250 - 360 = 26140~24665 + 3750 - 1425 - 850 = 26140
+J|6|1|A laptop and warranty sell together for 1400 cash. Stand-alone prices: 1200 and 600. Warranty not yet earned.|D:Cash:1400;C:Revenue:933;C:Unearned Revenue:467|1400 x 1200/1800 = 933~1400 x 600/1800 = 467
+J|6|2|Services of 5000 are performed on account. Record it.|D:Accounts Receivable:5000;C:Revenue:5000|Debit receivable~Credit revenue
+S|6|3|Receivables 80000, 5% uncollectible, allowance has a 1000 credit balance.|Required allowance:4000;Bad debt expense:3000|80000 x 5% = 4000~4000 - 1000 = 3000
+C|7|1|Periodic FIFO: 200 units at 10, then 300 at 11, then 250 at 12. 270 units remain. Ending inventory?|3240;3220;3080;8300=b|250 x 12 + 20 x 11 = 3220
+J|7|2|Periodic system: opening inventory 375000, purchases 1650000, ending count 420000. Close purchases.|D:Inventory:45000;D:Cost of Goods Sold:1605000;C:Purchases:1650000|Inventory rises 45000~COGS = 375000 + 1650000 - 420000
+S|7|3|Fire estimate: opening inventory 240000, purchases 2819000, sales 3800000, gross profit 30%.|Goods available:3059000;Estimated COGS:2660000;Ending inventory:399000|240000 + 2819000~3800000 x 70%~3059000 - 2660000
+J|8|1|Equipment 435000, transport 10000, staff training 12000, installation 5500, all cash. Record the equipment only.|D:Equipment:450500;C:Cash:450500|435000 + 10000 + 5500 = 450500~Training is expensed
+S|8|2|Cost 50000, residual 5000, 5-year life, straight-line.|Annual depreciation:9000;Book value after 2 years:32000|(50000 - 5000) / 5 = 9000~50000 - 18000 = 32000
+J|8|3|Equipment costing 20000 with accumulated depreciation 15000 is sold for 7000 cash.|D:Cash:7000;D:Accumulated Depreciation:15000;C:Equipment:20000;C:Gain on Disposal:2000|Book value = 5000~Gain = 7000 - 5000 = 2000
+C|9|1|A lawsuit loss is possible but not probable. Under IFRS you:|Accrue it;Disclose it in the notes;Ignore it;Record revenue=b|Disclose a contingent liability unless remote.
+J|9|2|155000 borrowed May 1 at 5%. Accrue interest at Dec 31.|D:Interest Expense:5167;C:Interest Payable:5167|155000 x 5% x 8/12 = 5167
+S|9|3|Loan 300000 at 3%, annual payment 55379. Year 1 figures?|Interest:9000;Principal:46379;Ending balance:253621|300000 x 3%~55379 - 9000~300000 - 46379
+C|10|1|150000 shares have a 3-for-2 split. Shares outstanding after?|150000;200000;225000;250000=c|150000 x 3/2 = 225000
+J|10|2|Common shares 83700 for 5400 shares. Repurchase and cancel 300 shares at 17 each.|D:Common Shares:4650;D:Retained Earnings:450;C:Cash:5100|Book value 15.50 x 300 = 4650~Excess 450 to retained earnings
+S|10|3|100000 cumulative 8 dollar preferred shares, 2 years in arrears. Pay arrears, current preferred, and 5 per share on 1000000 common.|Arrears:1600000;Current preferred:800000;Common:5000000;Total:7400000|100000 x 8 x 2~100000 x 8~1000000 x 5~Sum = 7400000
+C|11|1|Cash paid for equipment is which cash flow activity?|Operating;Investing;Financing;Not reported=b|Buying long-term assets is investing.
+C|11|2|Cash from issuing common shares is which activity?|Operating;Investing;Financing;Not reported=c|Raising money from owners is financing.
+S|11|3|Indirect method: net income 60000, depreciation 8000, receivables up 5000, payables up 3000.|Operating cash flow:66000|60000 + 8000 - 5000 + 3000 = 66000
+ 
