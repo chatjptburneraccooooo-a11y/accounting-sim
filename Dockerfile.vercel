@@ -8,8 +8,5 @@ WORKDIR /app
 COPY --from=build /app/out ./out
 COPY web ./web
 COPY questions.txt ./
-COPY config.properties ./
 ENV HOST=0.0.0.0 PORT=80
-CMD ["java", "-cp", "out", "Main']]
-
-
+CMD ["java", "-cp", "out", "Main"]
