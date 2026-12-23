@@ -35,7 +35,7 @@ const button = (label, action) => {
 function home() {
   game++; total = 0; answered = 0; list = []; pos = 0;  // nothing is kept
   homeBtn.hidden = true; progress.textContent = "";
-  screen_.innerHTML = '<h1 class="bubble">Accountant Simulator</h1>';
+  screen_.innerHTML = '<h1 class="bubble"><img class="logo" src="logo.svg" alt="">Accountant Simulator</h1>';
   button("Start", menu);
 }
 function menu() {

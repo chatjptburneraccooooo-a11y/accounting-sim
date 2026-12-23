@@ -47,7 +47,7 @@ public class Main {
                 file(ex, "index.html", "text/html");
             } else if (path.equals("/style.css")) {
                 file(ex, "style.css", "text/css");
-            } else if (path.equals("/app.js")) {
+            } else if (path.equals("/logo.svg")) { file(ex, "logo.svg", "image/svg+xml"); } else if (path.equals("/app.js")) {
                 file(ex, "app.js", "text/javascript");
             } else {
                 ex.sendResponseHeaders(404, -1);
